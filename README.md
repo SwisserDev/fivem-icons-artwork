@@ -2,17 +2,19 @@
 
 # FiveM Inventory Icons — Drawn Artwork
 
-1235 inventory item icons for FiveM in one consistent drawn artwork style,
-on transparent backgrounds, across 27 categories. CC0, so use them for
+1347 inventory item icons for FiveM in one consistent drawn artwork style,
+on transparent backgrounds, across 28 categories. CC0, so use them for
 anything including paid servers, no credit needed.
 
 Filenames follow the qb-core `shared/items.lua` naming, so most items match an existing entry without renaming.
 
 ## Download
 
+The current branch includes 112 new weapon and equipment icons. [Download the current collection](https://github.com/SwisserDev/fivem-icons-artwork/archive/refs/heads/main.zip) to get them in all three formats. The v1.0 archives below contain the original collection.
+
 | | | |
 | --- | --- | --- |
-| **Everything** | 1235 icons | [`fivem-icons-artwork-v1.0.zip`](https://github.com/SwisserDev/fivem-icons-artwork/releases/download/v1.0/fivem-icons-artwork-v1.0.zip) |
+| **Original v1.0 pack** | 1235 icons | [`fivem-icons-artwork-v1.0.zip`](https://github.com/SwisserDev/fivem-icons-artwork/releases/download/v1.0/fivem-icons-artwork-v1.0.zip) |
 
 Or take single files straight out of [`png-256/`](png-256). No archive, no account.
 
@@ -45,6 +47,15 @@ matching filename.
 `items.json` lists every icon with its category and label.
 
 ## What's in it
+
+<details>
+<summary><b>Weapons and equipment</b> (112 icons)</summary>
+
+![Weapons and equipment](preview/weapons.png)
+
+`weapon_pistol` · `weapon_assaultrifle` · `weapon_raypistol` · `weapon_knife` · `weapon_grenade` · `weapon_advancedrifle` · `weapon_appistol` · `weapon_assaultrifle_mk2` · `weapon_assaultshotgun` · `weapon_assaultsmg` · `weapon_autoshotgun` · `weapon_bat` · `weapon_battleaxe` · `weapon_battlerifle` · `weapon_bottle` · `weapon_bullpuprifle` · `weapon_bullpuprifle_mk2` · `weapon_bullpupshotgun` · `weapon_candycane` · `weapon_carbinerifle` · `weapon_carbinerifle_mk2` · `weapon_ceramicpistol` · `weapon_combatmg_mk2` · `weapon_combatpdw` · `weapon_combatpistol` · `weapon_combatshotgun` · `weapon_compactrifle` · `weapon_crowbar` · `weapon_dagger` · `weapon_dbshotgun` · `weapon_doubleaction` · `weapon_emplauncher` · `weapon_flaregun` · `weapon_flashlight` · `weapon_gadgetpistol` · `weapon_golfclub` · `weapon_grenadelauncher` · `weapon_gusenberg` · `weapon_hammer` · `weapon_hatchet` · `weapon_heavypistol` · `weapon_heavyrifle` · `weapon_heavyshotgun` · `weapon_heavysniper` · `weapon_heavysniper_mk2` · `weapon_hominglauncher` · `weapon_knuckle` · `weapon_machete` · `weapon_machinepistol` · `weapon_marksmanpistol` · `weapon_marksmanrifle` · `weapon_marksmanrifle_mk2` · `weapon_militaryrifle` · `weapon_minismg` · `weapon_musket` · `weapon_navyrevolver` · `weapon_nightstick` · `weapon_pistol50` · `weapon_pistolxm3` · `weapon_pistol_mk2` · `weapon_poolcue` · `weapon_precisionrifle` · `weapon_pumpshotgun` · `weapon_pumpshotgun_mk2` · `weapon_railgun` · `weapon_railgunxm3` · `weapon_raycarbine` · `weapon_rayminigun` · `weapon_revolver` · `weapon_revolver_mk2` · `weapon_smg` · `weapon_smg_mk2` · `weapon_sniperrifle` · `weapon_snowlauncher` · `weapon_snspistol` · `weapon_snspistol_mk2` · `weapon_specialcarbine` · `weapon_specialcarbine_mk2` · `weapon_stone_hatchet` · `weapon_stungun` · `weapon_stunrod` · `weapon_switchblade` · `weapon_tacticalrifle` · `weapon_tecpistol` · `weapon_vintagepistol` · `weapon_wrench` · `weapon_acidpackage` · `weapon_ball` · `weapon_briefcase` · `weapon_briefcase_02` · `weapon_briefcase_03` · `weapon_bzgas` · `weapon_digiscanner` · `weapon_fertilizercan` · `weapon_fireextinguisher` · `weapon_flare` · `weapon_garbagebag` · `weapon_grenadelauncher_smoke` · `weapon_hackingdevice` · `weapon_handcuffs` · `weapon_hazardcan` · `weapon_metaldetector` · `weapon_molotov` · `weapon_newspaper` · `weapon_petrolcan` · `weapon_remotesniper` · `weapon_smokegrenade` · `weapon_snowball` · `weapon_stinger` · `weapon_strickler` · `weapon_stungun_mp` · `weapon_tranquilizer`
+
+</details>
 
 <details>
 <summary><b>Food</b> (100 icons)</summary>
